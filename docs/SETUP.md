@@ -1,7 +1,7 @@
 # Setup Guide
 
 Follow these steps in order. Nothing will run correctly until all four
-external services (Supabase, Anthropic, OpenAI, Telegram) are wired up.
+external services (Supabase, Anthropic, Gemini, Telegram) are wired up.
 
 ## 1. Install dependencies
 
@@ -31,11 +31,12 @@ Create a key at [platform.claude.com](https://platform.claude.com) →
 (`claude-opus-4-8` by default) and the cheap background fact-extraction model
 (`claude-haiku-4-5`).
 
-## 4. Get an OpenAI API key (embeddings only)
+## 4. Get a Gemini API key (embeddings only, free tier)
 
-Anthropic doesn't offer an embeddings API, so RAG uses OpenAI's
-`text-embedding-3-small` for turning text into vectors. Create a key at
-[platform.openai.com](https://platform.openai.com) → `OPENAI_API_KEY`.
+Anthropic/OpenRouter don't offer an embeddings API, so RAG uses Google's
+`gemini-embedding-001` (free tier) for turning text into vectors. Create a key
+at [aistudio.google.com/apikey](https://aistudio.google.com/apikey) →
+`GEMINI_API_KEY`.
 
 ## 5. Fill in your env file
 
@@ -44,7 +45,7 @@ cp .env.example .env.local
 ```
 
 Fill in `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `ANTHROPIC_API_KEY`, and
-`OPENAI_API_KEY`. Leave the Telegram variables for step 7.
+`GEMINI_API_KEY`. Leave the Telegram variables for step 7.
 
 ## 6. Ingest the sample knowledge base
 

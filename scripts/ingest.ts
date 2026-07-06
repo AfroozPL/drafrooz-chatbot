@@ -1,14 +1,14 @@
 /**
  * Chunks + embeds + inserts everything under ./knowledge into the `documents`
  * table for RAG. Run with `npm run ingest` after the Supabase migrations have
- * been applied and .env.local has real Supabase and OpenAI key values.
+ * been applied and .env.local has real Supabase and Gemini key values.
  */
 import { config } from "dotenv";
 config({ path: ".env.local" });
 
 import fs from "node:fs";
 import path from "node:path";
-import { embedTexts } from "@/lib/openai/embeddings";
+import { embedTexts } from "@/lib/gemini/embeddings";
 import { getSupabase } from "@/lib/supabase/server";
 
 const KNOWLEDGE_DIR = path.join(process.cwd(), "knowledge");

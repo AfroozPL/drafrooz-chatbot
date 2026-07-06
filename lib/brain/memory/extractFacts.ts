@@ -15,7 +15,7 @@ Return ONLY valid JSON in exactly this shape: {"facts": [{"fact_key": "...", "fa
  * tool — the spec calls for exactly two function-calling tools.
  *
  * Uses response_format:"json_object" (OpenAI-compatible, supported by
- * google/gemini-flash-2.0 on OpenRouter) so the reply is always valid JSON.
+ * google/gemini-2.5-flash on OpenRouter) so the reply is always valid JSON.
  */
 export async function extractAndStoreFacts(
   userKey: string,

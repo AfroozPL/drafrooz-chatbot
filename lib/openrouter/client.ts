@@ -24,8 +24,8 @@ export function getOpenRouter(): OpenAI {
 
 /** Main chat model. Override via OPENROUTER_CHAT_MODEL env var. */
 export const CHAT_MODEL =
-  process.env.OPENROUTER_CHAT_MODEL || "google/gemini-flash-2.0";
+  process.env.OPENROUTER_CHAT_MODEL || "google/gemini-2.5-flash";
 
 /** Cheap model for background memory fact extraction. */
 export const MEMORY_MODEL =
-  process.env.OPENROUTER_MEMORY_MODEL || "google/gemini-flash-2.0";
+  process.env.OPENROUTER_MEMORY_MODEL || "google/gemini-2.5-flash";

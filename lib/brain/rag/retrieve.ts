@@ -1,5 +1,5 @@
 import { getSupabase } from "@/lib/supabase/server";
-import { embedText } from "@/lib/openai/embeddings";
+import { embedText } from "@/lib/gemini/embeddings";
 
 export interface RetrievedChunk {
   id: number;

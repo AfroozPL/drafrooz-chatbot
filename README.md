@@ -15,8 +15,8 @@ For how it's built and why → [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - **Next.js (App Router, TypeScript)**, deployed to Vercel.
 - **Supabase + pgvector** for the RAG corpus, conversations, memory, leads,
   and registrations.
-- **OpenAI `text-embedding-3-small`** for embeddings (Anthropic has no
-  embeddings API).
+- **Google Gemini `gemini-embedding-001`** (free tier) for embeddings
+  (Anthropic/OpenRouter have no embeddings API).
 - **Anthropic Claude (`claude-opus-4-8`)** via `@anthropic-ai/sdk` for the
   brain's reasoning and tool use.
 

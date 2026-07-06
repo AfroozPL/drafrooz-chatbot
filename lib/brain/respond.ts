@@ -32,7 +32,7 @@ const MAX_TOOL_ITERATIONS = 5;
 
 /**
  * The centralized "brain": loads memory + RAG context, runs a tool-use loop
- * via OpenRouter (google/gemini-flash-2.0 by default), and persists the
+ * via OpenRouter (google/gemini-2.5-flash by default), and persists the
  * conversation. All three surfaces (Telegram, /chat, widget) funnel through
  * this single function.
  *
