@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Widget embed demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 640px;
+        margin: 80px auto;
+        padding: 0 24px;
+        color: #1f2937;
+      }
+      code {
+        background: #f3f4f6;
+        padding: 2px 6px;
+        border-radius: 4px;
+      }
+      pre {
+        background: #111827;
+        color: #e5e7eb;
+        padding: 16px;
+        border-radius: 8px;
+        overflow-x: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>This is "some other website"</h1>
+    <p>
+      This page stands in for a third-party site that has installed the embeddable chat
+      widget. The floating bubble in the bottom-right corner is injected entirely by
+      <code>/widget.js</code> — nothing else on this page knows about the chatbot.
+    </p>
+    <p>It was embedded with a single line:</p>
+    <pre>&lt;script src="/widget.js" async&gt;&lt;/script&gt;</pre>
+    <p>
+      On a real third-party domain, the <code>src</code> would point at your deployed
+      app's origin, e.g. <code>https://your-app.vercel.app/widget.js</code>.
+    </p>
+
+    <!-- The actual embed under test: -->
+    <script src="/widget.js" async></script>
+  </body>
+</html>
